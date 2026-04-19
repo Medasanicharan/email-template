@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────
+# NEVER commit these to Git
+# ─────────────────────────────────────────────────────────────
+
+# Terraform state (contains ALL resource details including secrets)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Variable files with real values (keep terraform.tfvars out of Git)
+terraform.tfvars
+*.auto.tfvars
+
+# Sent log (runtime artifact)
+sent_log.json
+
+# Resume PDF (personal file)
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
