@@ -10,7 +10,7 @@
 .terraform.lock.hcl
 
 # Variable files with real values (keep terraform.tfvars out of Git)
-terraform.tfvars
+# terraform.tfvars
 *.auto.tfvars
 
 # Sent log (runtime artifact)
